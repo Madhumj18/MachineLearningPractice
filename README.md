@@ -1,0 +1,2 @@
+# MachineLearningPractice
+Practiced Linear Regression 
